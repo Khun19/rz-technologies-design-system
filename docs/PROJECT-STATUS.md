@@ -36,7 +36,7 @@ Stabilize the shared RZ Technologies Design System repository and establish a re
 - Run conclusion: **SUCCESS**; the single `build` job completed successfully.
 - Steps passed: retired-platform reference scan, pnpm setup, Node setup, frozen-lockfile install, token contrast, workspace typecheck, workspace build.
 - A later run (53059969634) on intermediate SHA `08452c02591163575546b20de96688df1d0a899d` failed at the retired-platform-reference scan; all later steps were skipped. The available connector did not expose readable job logs, so the precise match/root cause remains **UNKNOWN**. This run does not validate the current head.
-- Current branch head after the documentation updates: `1ef5e679b0cd95c137a92124f9556e0afbc28a91`. No completed CI run has yet been verified for this exact SHA; exact-head CI is **NOT VERIFIED**.
+- The authoritative current branch/head SHA is the live PR #2 metadata. This handoff file is updated in the same branch, so a hard-coded head SHA here would become stale as soon as this file is committed. Verify exact-head CI against the live PR head before merge; at the time of this update, the latest exact-head run is still in progress.
 - Product integration, package publication, APK provenance, emulator testing, and physical-device acceptance: **NOT RUN**.
 
 ## External settings and review state (last checked 2027-01-01)
