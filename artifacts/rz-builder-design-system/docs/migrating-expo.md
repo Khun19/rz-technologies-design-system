@@ -1,4 +1,4 @@
-# Migrating Expo UI to RZ Builder Design System
+# Migrating Expo UI to the RZ Technologies Design System
 
 Read `artifacts/rz-builder-design-system/docs/AGENTS.md` and
 `artifacts/rz-builder-design-system/docs/consuming-expo.md` first. Use this guide
