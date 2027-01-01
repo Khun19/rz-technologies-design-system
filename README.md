@@ -31,9 +31,12 @@ This repository is being stabilized before product integrations. Do not treat a 
 
 ## Prerequisites
 
+- Linux x64 with glibc (the currently supported local build environment)
 - Node.js 22
 - pnpm 10
 - Git
+
+The workspace dependency overrides intentionally omit several native optional packages for other operating systems and architectures. On macOS, Windows, Linux ARM64, or musl-based Linux, use a supported `linux/amd64` container or WSL2 on an x64 Windows host rather than assuming native installation/build support.
 
 Use pnpm rather than npm or Yarn. Install from the committed lockfile:
 
@@ -47,8 +50,8 @@ The current workspace CI runs these checks from the repository root:
 
 ```sh
 pnpm --filter @workspace/rz-builder-design-system run test:tokens
-pnpm run typecheck
-pnpm run build
+PORT=20455 BASE_PATH=/rz-builder-design-system/ pnpm run typecheck
+PORT=20455 BASE_PATH=/rz-builder-design-system/ pnpm run build
 ```
 
 The current Design System Vite configuration requires `PORT` and `BASE_PATH`. For a local development session, set both explicitly, for example:
