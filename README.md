@@ -75,4 +75,4 @@ Follow [the project workflow and handoff policy](docs/DEVELOPMENT-WORKFLOW.md). 
 
 ## License and package publishing
 
-The root package currently declares `MIT`, but the repository has no root `LICENSE` file and GitHub reports no detected repository license. This mismatch must be resolved before publishing reusable packages. The intended legal license must be confirmed before adding a license text; the package metadata alone is not a substitute for the license grant.
+The repository uses the MIT License. The root `LICENSE` file contains the standard MIT grant and the approved `Copyright (c) 2027 RZ Technologies` notice; the root package metadata declares `MIT`. Package publishing remains gated on exact-head CI, independent review, and the remaining release checks.
