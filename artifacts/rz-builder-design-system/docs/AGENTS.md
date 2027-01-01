@@ -1,7 +1,6 @@
-# RZ Builder Design System design system
+# RZ Technologies Design System — package guidance
 
-This package defines the visual language for the project. Use it whenever you
-build or restyle UI so every surface looks like the same product. It is a real
+This package defines the shared visual language for RZ Technologies products. Use it when building or restyling product-agnostic UI so products share consistent foundations without forcing identical product experiences. It is a real
 workspace package (`@workspace/rz-builder-design-system`): other artifacts depend
 on it and import its theme and components directly.
 
@@ -20,9 +19,10 @@ on it and import its theme and components directly.
   original “UNIVERSAL APK BUILDER” tagline.
 - `src/components/ui/` — the initial shadcn scaffold, exported as
   `./components/*`. Generated systems keep and theme it; Figma imports prune and
-  restyle it; code imports replace it with the source component library. RZ
-  Builder additions include `Button` loading/size/variant behavior,
-  `IconButton`, and typed `BuildStatusBadge`.
+  restyle it; code imports replace it with the source component library. The
+  current first-product implementation includes `Button` loading/size/variant
+  behavior, `IconButton`, and typed `BuildStatusBadge`; review product-specific
+  states before treating them as universal shared components.
 - `src/lib/` (`cn`) and `src/hooks/` — exported as `./lib/*` and `./hooks/*`.
 - `src/App.tsx` — the entry point for the living style guide.
 - `src/preview/DesignSystemBrowser.tsx` — the persistent grouped navigation,
@@ -61,7 +61,7 @@ excessive neon and decorative glow. The light theme is a contrast-checked
 counterpart. Product behavior and UI usage rules must come from the product
 implementation, not be inferred from the logo.
 
-The workspace currently contains this design-system package and a health-only
+The workspace currently contains this shared design-system package and a health-only
 API server, not an RZ Builder web client or Android application. Do not present
 preview examples as live projects or builds, and do not claim Android, APK,
 provenance, or device acceptance behavior is implemented.
@@ -161,5 +161,5 @@ the import resolves and the primitive uses this design system's theme.
 - Match exact token values. Do not invent colors, fonts, spacing, or radii in a
   consuming app.
 - Keep product data, navigation, application state, and product-specific
-  compositions in the app. Product-agnostic visual primitives belong here.
+  compositions in each product app. Product-agnostic visual primitives belong here.
 - Read these docs in place. Do not copy them into another artifact.
