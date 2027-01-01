@@ -1,4 +1,4 @@
-# Consuming RZ Builder Design System in slide decks
+# Consuming the RZ Technologies Design System in slide decks
 
 Read `artifacts/rz-builder-design-system/docs/AGENTS.md` first. Slide decks
 (SDM documents) do not consume CSS, Tailwind, or React components. Do NOT add

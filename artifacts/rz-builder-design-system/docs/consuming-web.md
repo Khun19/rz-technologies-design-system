@@ -1,4 +1,4 @@
-# Consuming RZ Builder Design System in web apps
+# Consuming the RZ Technologies Design System in web apps
 
 Read `artifacts/rz-builder-design-system/docs/AGENTS.md` first. This guide covers
 React/Vite and other shadcn/Tailwind web consumers. If the app already contains
