@@ -48,7 +48,9 @@ Stabilize the shared RZ Technologies Design System repository and establish a re
 
 ## License and publishing gate
 
-The root `package.json` declares `MIT`, but there is no root `LICENSE` file and GitHub repository metadata reports `license: null`. This is an unresolved metadata/legal-documentation mismatch. Confirm the intended license with the repository owner before adding license text. Do not publish reusable packages until the intended license and corresponding root license file are resolved.
+- **CONFIRMED** — repository owner approved MIT as the repository license and approved the copyright notice `Copyright (c) 2027 RZ Technologies`.
+- **ADDED / VERIFIED** — root `LICENSE` contains the standard MIT License text and the approved copyright notice. Root `package.json` continues to declare `MIT`.
+- Package publishing is still gated on successful exact-head CI, independent review, and completion of the remaining repository/release checks.
 
 ## Next actions
 
