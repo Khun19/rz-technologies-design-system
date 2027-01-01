@@ -24,6 +24,8 @@ Stabilize the shared RZ Technologies Design System repository and establish a re
 - Replaced the generated npm/webpack workflow with pnpm frozen-lockfile install, token contrast, typecheck, and workspace build checks.
 - Added the root README and `docs/DEVELOPMENT-WORKFLOW.md`.
 - Updated the root README to identify RZ Technologies as the master brand and describe this repository as a shared Design System.
+- Aligned the design-system overview, package contributor guidance, development workflow, and web/Expo/slides consumption and migration guide titles with the shared RZ Technologies scope.
+- Preserved RZ Builder as a distinct product identity and retained its product-specific logo reference; the existing artifact directory and internal workspace package names remain unchanged.
 - Kept existing `artifacts/rz-builder-design-system/` paths and internal workspace package names unchanged to avoid mixing a broad internal rename into stabilization.
 
 ## Current evidence
@@ -33,12 +35,13 @@ Stabilize the shared RZ Technologies Design System repository and establish a re
 - Exact tested head SHA: `5d5ca327c7955735789e43478a92f36e58673678`.
 - Run conclusion: **SUCCESS**; the single `build` job completed successfully.
 - Steps passed: retired-platform reference scan, pnpm setup, Node setup, frozen-lockfile install, token contrast, workspace typecheck, workspace build.
-- This CI evidence predates the documentation-only commits now being added. It does **not** validate the new documentation head; a fresh exact-head CI result is required.
+- A later run (53059969634) on intermediate SHA `08452c02591163575546b20de96688df1d0a899d` failed at the retired-platform-reference scan; all later steps were skipped. The available connector did not expose readable job logs, so the precise match/root cause remains **UNKNOWN**. This run does not validate the current head.
+- Current branch head after the documentation updates: `1ef5e679b0cd95c137a92124f9556e0afbc28a91`. No completed CI run has yet been verified for this exact SHA; exact-head CI is **NOT VERIFIED**.
 - Product integration, package publication, APK provenance, emulator testing, and physical-device acceptance: **NOT RUN**.
 
 ## External settings and review state (last checked 2027-01-01)
 
-- GitHub repository Website field: API metadata currently returns an empty string. The earlier PR description claiming that an external preview URL remains configured is stale and should not be relied on.
+- GitHub repository Website field: API metadata currently returns an empty string. The earlier PR description claiming that an external preview URL remains configured is stale; update the PR description to reflect the current metadata.
 - Account-level OAuth/app authorization: **NOT VERIFIED**. Repository file commits cannot establish or revoke account-level authorization; review this in the relevant GitHub account settings.
 - PR #2: **OPEN / DRAFT**. No review submissions were returned by the GitHub reviews endpoint at the time of this check.
 - Merge: **NOT RUN**. Keep the PR in draft until the remaining external authorization review, independent review, and exact-head CI requirements are satisfied.
