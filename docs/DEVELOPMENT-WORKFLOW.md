@@ -15,7 +15,7 @@ Build a stable, reusable RZ Technologies Design System as shared infrastructure 
 - Keep secrets out of source, issues, commits, screenshots, and logs.
 - Do not reintroduce retired external-platform files, dependencies, environment variables, or plugins.
 - Do not couple Design System CI to Android build/device acceptance. They are separate gates.
-- At the end of each work session, update the status/handoff record with the exact main SHA, branch/PR, changed paths, checks and blockers.
+- At the end of each work session, update the status/handoff record with the exact main SHA, branch/PR, changed paths, checks and blockers. Treat recorded SHAs and run IDs as **historical snapshots**; use live PR metadata and Actions runs to determine the current head and its checks.
 
 ## Phase gates
 
@@ -95,11 +95,11 @@ Build a stable, reusable RZ Technologies Design System as shared infrastructure 
 Update `docs/PROJECT-STATUS.md` with:
 
 - Date/time (UTC)
-- Main SHA and PR head SHA
+- Main SHA and PR head SHA as historical snapshot
 - Current phase and completed exit gates
 - Branch/PR links and changed paths
-- Exact check run IDs and conclusions
+- Exact check run IDs and conclusions, clearly labeled with the SHA tested
 - Open blockers and the next single action
 - Explicitly unverified items
 
-The status file must distinguish **PASS**, **FAIL**, **PENDING**, and **NOT RUN**. Never convert missing evidence into a pass.
+The status file must distinguish **PASS**, **FAIL**, **PENDING**, and **NOT RUN**. Never convert missing evidence into a pass. Live PR and Actions metadata are authoritative for current-head status.
