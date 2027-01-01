@@ -2,7 +2,7 @@
 
 ## Goal
 
-Build a stable, reusable RZ Builder Design System first, then integrate it with the separate Builder repository through a versioned, testable contract. Keep this workflow in the repository so a future ChatGPT session or contributor can resume from evidence instead of relying on chat history.
+Build a stable, reusable RZ Technologies Design System as shared infrastructure for products across the RZ Digital Ecosystem. RZ Builder (the Universal ZIP-to-APK Builder) is an intended first consumer, not the exclusive scope. Integrate each product through a versioned, testable contract. Keep this workflow in the repository so a future contributor can resume from evidence instead of relying on chat history.
 
 ## Operating rules
 
@@ -56,7 +56,7 @@ Build a stable, reusable RZ Builder Design System first, then integrate it with 
 ### Phase 4 — Component system
 
 - Inventory current components before adding new ones.
-- Prioritize components used by the RZ Builder product; avoid growing a component catalog without consumers.
+- Prioritize product-agnostic components with demonstrated reuse across RZ products. Keep product-specific workflows, states, and compositions in their respective product repositories; do not grow a component catalog without consumers.
 - Validate responsive layout, keyboard access, focus states, accessible names, reduced-motion behavior where relevant, and token usage.
 - Keep examples/previews connected to real component implementations.
 
