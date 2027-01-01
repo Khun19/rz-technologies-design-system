@@ -1,15 +1,10 @@
-# RZ Builder design system
+# RZ Technologies Design System
 
 ## Purpose and status
 
-This package defines the shared visual foundation for RZ Builder, a
-framework-aware Universal ZIP-to-APK Builder. Its visual direction is Silver
-Chrome Premium Tech: obsidian surfaces, restrained silver actions, neutral
-grays, clear hierarchy, and minimal decoration.
+This package defines the shared visual foundation for RZ Technologies products across the RZ Digital Ecosystem. Its visual direction is Silver Chrome Premium Tech: obsidian surfaces, restrained silver actions, neutral grays, clear hierarchy, and minimal decoration. The Universal ZIP-to-APK Builder (RZ Builder) is the first product context represented in the current component set; this does not limit the system's intended cross-product scope.
 
-The logo preview uses the user's source image unchanged. Keep the product name
-exactly `RZ Builder` and retain the supplied `UNIVERSAL APK BUILDER` tagline
-when using that source artwork.
+The logo preview uses the supplied RZ Builder product artwork unchanged. When using that product-specific source image, preserve the product name `RZ Builder` and its `UNIVERSAL APK BUILDER` tagline. Do not treat that product lockup as a replacement for the RZ Technologies master brand identity.
 
 This workspace does not currently contain the RZ Builder web client, build
 workflow endpoints, or an Android application. The package implements reusable
@@ -29,7 +24,7 @@ device acceptance evidence.
 - The token validator checks completeness, alias resolution, typography
   fallbacks, and WCAG AA contrast for the defined text/surface and status/
   background pairs.
-- The existing component scaffold is themed. RZ Builder additions include
+- The existing component scaffold is themed. The current first-product implementation includes
   `Button` loading/disabled behavior and size/variant tokens, `IconButton` with
   a required accessible name, and a typed `BuildStatusBadge` supporting
   `QUEUED`, `RUNNING`, `PASSED`, `FAILED`, `CANCELED`, `NOT_RUN`, and
@@ -120,9 +115,7 @@ device acceptance passed. Missing evidence must remain `NOT_RUN` or
 ### Existing scaffold components
 
 The package includes the initial reusable component scaffold under
-`src/components/ui/`. It is not a claim that every component is fully audited
-for the RZ Builder workflows. Check the component source and story before
-reusing it; extend an existing primitive rather than duplicating it.
+`src/components/ui/`. It is not a claim that every component is fully audited for every RZ product. Check the component source and story before reusing it; extend an existing primitive rather than duplicating it. Keep product-specific workflow composition and state outside the shared foundation.
 
 ## Accessibility and responsive rules
 
@@ -191,7 +184,7 @@ Recorded for this design-system revision:
 - **NOT RUN** — automated component, responsive viewport, keyboard, screen-reader,
   and visual-regression suites; no such test harness existed in the artifact.
 - **NOT VERIFIED** — real RZ Builder workflows and Android rendering; neither
-  product source exists in this workspace.
+  product source exists in this workspace. Other RZ product integrations are also not verified.
 
 The untouched-repository baseline was not recorded before the initial design
 system artifact was scaffolded. There were no product-specific web/Android
