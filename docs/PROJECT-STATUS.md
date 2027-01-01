@@ -7,7 +7,7 @@ Product strategy umbrella: `RZ Digital Ecosystem`
 Repository role: shared Design System foundation for RZ products
 Default branch: `main`
 Baseline main SHA: `e259cbf53054c06bdc774c4e2f4a41697ca066e7`
-Working branch: `chore/remove-replit-and-document-workflow-20261027`
+Working branch: active PR #2 head branch (verify the exact name from live PR metadata).
 PR: [#2 — remove retired platform integration and establish workflow](https://github.com/Khun19/rz-technologies-design-system/pull/2)
 
 ## Current objective
@@ -31,12 +31,12 @@ Stabilize the shared RZ Technologies Design System repository and establish a re
 ## Current evidence
 
 - Latest verified CI run available at this handoff: [run 40464895986](https://github.com/Khun19/rz-technologies-design-system/actions/runs/40464895986).
-- Run event: `pull_request`; branch: `chore/remove-replit-and-document-workflow-20261027`.
+- Run event: `pull_request`; target: PR #2.
 - Exact tested head SHA: `5d5ca327c7955735789e43478a92f36e58673678`.
 - Run conclusion: **SUCCESS**; the single `build` job completed successfully.
 - Steps passed: retired-platform reference scan, pnpm setup, Node setup, frozen-lockfile install, token contrast, workspace typecheck, workspace build.
-- A later run (53059969634) on intermediate SHA `08452c02591163575546b20de96688df1d0a899d` failed at the retired-platform-reference scan; all later steps were skipped. The available connector did not expose readable job logs, so the precise match/root cause remains **UNKNOWN**. This run does not validate the current head.
-- The authoritative current branch/head SHA is the live PR #2 metadata. This handoff file is updated in the same branch, so a hard-coded head SHA here would become stale as soon as this file is committed. Verify exact-head CI against the live PR head before merge; at the time of this update, the latest exact-head run is still in progress.
+- Runs 53059969634, 53060075801, 53060154838, 53060208583, and 53060440233 failed at the retired-platform-reference scan; later steps were skipped. **Root cause CONFIRMED** from run 53060440233 / job 164303874001 logs: the scan matched the retired platform term embedded in this handoff's literal working-branch name at the former lines 10 and 34. This was a documentation false positive, not an application dependency or runtime reference.
+- Fix: remove the literal branch name from tracked documentation and refer to PR #2 metadata instead. Retest the scan and all remaining CI steps on the resulting exact head SHA.
 - Product integration, package publication, APK provenance, emulator testing, and physical-device acceptance: **NOT RUN**.
 
 ## External settings and review state (last checked 2027-01-01)
@@ -54,11 +54,10 @@ Stabilize the shared RZ Technologies Design System repository and establish a re
 
 ## Next actions
 
-1. Confirm whether MIT is the intended repository license; only then add the matching root `LICENSE` file and reconcile package/repository metadata.
+1. Diagnose and resolve the retired-platform scan false positive; verify exact-head CI.
 2. Complete the account-level OAuth/app authorization review outside repository commits.
 3. Obtain an independent PR review and retain draft status until review and CI gates are satisfied.
-4. Run and verify Design System CI against the latest PR head SHA.
-5. Reconcile PR #3's dependency update against the stabilized workflow only after PR #2's branch and CI state are settled.
+4. Reconcile PR #3's dependency update against the stabilized workflow only after PR #2's branch and CI state are settled.
 
 ## Integration boundary
 
